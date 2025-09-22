@@ -1,12 +1,96 @@
-# React + Vite
+# 🎬 Movie App with Search
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Hero Banner](./public/hero.png)
 
-Currently, two official plugins are available:
+A modern web application to **discover, search, and explore movies** effortlessly. Built with **React**, **Tailwind CSS**, and **Appwrite**, powered by **TMDB API**.  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🔍 **Real-time movie search** with debounce to reduce unnecessary API calls  
+- 📈 **Trending movies section** based on popularity and user searches  
+- 💾 **Search analytics** tracked via Appwrite backend  
+- 🖼️ **Responsive movie cards** with posters and titles  
+- ⏳ **Loading indicators** for smooth user experience  
+- ⚠️ **Error handling** for failed API requests  
+
+---
+
+## 🛠️ Technologies Used
+
+- **Frontend:** React, Tailwind CSS  
+- **Backend:** Appwrite (for search tracking and analytics)  
+- **API:** The Movie Database (TMDB) API  
+- **Utilities:** `react-use` for debounce  
+
+---
+
+## 🖥️ Demo
+
+Try the app locally to explore movies in real-time and view trending searches.
+
+---
+
+## ⚡ Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/<your-username>/<repo-name>.git
+
+---
+Navigate into the project folder:
+
+cd movie-app-with-search
+
+---
+Install dependencies:
+
+npm install
+
+---
+Create a .env file and add your API keys:
+
+VITE_TMDB_API_KEY=your_tmdb_api_key
+VITE_APPWRITE_PROJECT_ID=your_appwrite_project_id
+VITE_APPWRITE_DATABASE_ID=your_database_id
+VITE_APPWRITE_COLLECTION_ID=your_collection_id
+
+---
+Start the development server:
+
+npm run dev
+
+---
+📝 Usage
+
+Type a movie name in the search bar to see real-time results.
+
+Scroll down to view trending movies based on search popularity.
+
+Click on any movie card to explore details (if implemented).
+
+---
+📊 Backend (Appwrite)
+
+Tracks search terms and count.
+
+Stores movie poster and ID for trending analytics.
+
+Top searched movies appear in the trending section.
+
+---
+🌟 Contribution
+
+Feel free to fork the repository and submit pull requests!
+
+Improve UI/UX.
+
+Add more movie details (ratings, overview, release date).
+
+Implement pagination or infinite scroll.
+
+---
+Made with ❤️ by Prajwal
+---
