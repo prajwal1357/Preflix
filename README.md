@@ -1,4 +1,4 @@
-# 🎬 Movie App with Search
+# 🎬 PREFLIX
 
 ![Hero Banner](./public/hero.png)
 
@@ -38,32 +38,32 @@ Try the app locally to explore movies in real-time and view trending searches.
 
 ```bash
 git clone https://github.com/<your-username>/<repo-name>.git
-
+```
 ---
 Navigate into the project folder:
-
+```
 cd movie-app-with-search
-
+```
 ---
 Install dependencies:
-
+```
 npm install
-
+```
 ---
 Create a .env file and add your API keys:
-
+```
 VITE_TMDB_API_KEY=your_tmdb_api_key
 VITE_APPWRITE_PROJECT_ID=your_appwrite_project_id
 VITE_APPWRITE_DATABASE_ID=your_database_id
 VITE_APPWRITE_COLLECTION_ID=your_collection_id
-
+```
 ---
 Start the development server:
-
+```
 npm run dev
-
+```
 ---
-📝 Usage
+>## 📝 Usage
 
 Type a movie name in the search bar to see real-time results.
 
@@ -72,7 +72,7 @@ Scroll down to view trending movies based on search popularity.
 Click on any movie card to explore details (if implemented).
 
 ---
-📊 Backend (Appwrite)
+>## 📊 Backend (Appwrite)
 
 Tracks search terms and count.
 
@@ -81,7 +81,8 @@ Stores movie poster and ID for trending analytics.
 Top searched movies appear in the trending section.
 
 ---
-🌟 Contribution
+
+>## 🌟 Contribution
 
 Feel free to fork the repository and submit pull requests!
 
@@ -92,5 +93,8 @@ Add more movie details (ratings, overview, release date).
 Implement pagination or infinite scroll.
 
 ---
-Made with ❤️ by Prajwal
----
+
+<br>
+
+<span style="font-size:20px; font-weight: 900;">Made with ❤️ by Prajwal</span>
+
